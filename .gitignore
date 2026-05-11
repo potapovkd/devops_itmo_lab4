@@ -1,2 +1,7 @@
 .env
 __pycache__/
+
+# Runtime artifacts (созданы docker compose при запуске)
+logs/
+config/
+plugins/
